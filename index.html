@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Decision Making: Art or Science?</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-bg"></div>
+
+  <main class="app">
+    <section class="hero card" id="intro">
+      <p class="eyebrow">INST 354 Final Project</p>
+
+      <h1>Decision Making:<br><span>Art or Science?</span></h1>
+
+      <p class="lead">
+        This program shows how people make decisions. Some parts are based on facts,
+        brain science, habits, and priming. Other parts are based on emotions,
+        experience, fears, wants, and personal judgment.
+      </p>
+
+      <div class="claim">
+        <strong>My answer:</strong>
+        Decision making is both an art and a science, but I think it is more of a science
+        because a lot of the process can be studied and explained.
+      </div>
+
+      <div class="source-box">
+        <h2>What I Used</h2>
+        <div class="source-list">
+          <span>The Brain with David Eagleman</span>
+          <span>Forbes India</span>
+          <span>Psychology Today</span>
+          <span>Priming from class</span>
+        </div>
+      </div>
+
+      <button class="primary-btn" onclick="startQuiz()">Start Decision Test</button>
+    </section>
+
+    <section class="quiz card hidden" id="quiz">
+      <div class="top-row">
+        <p class="question-count" id="questionCount"></p>
+        <p class="tag">Art vs Science</p>
+      </div>
+
+      <div class="progress">
+        <div id="progressBar"></div>
+      </div>
+
+      <h2 id="questionText"></h2>
+      <p class="help-text" id="questionHelp"></p>
+
+      <div class="buttons">
+        <button onclick="answerQuestion('science')">
+          <span>Science</span>
+          <small>Facts, brain, habits, process</small>
+        </button>
+        <button onclick="answerQuestion('art')">
+          <span>Art</span>
+          <small>Emotion, judgment, experience</small>
+        </button>
+        <button onclick="answerQuestion('both')">
+          <span>Both</span>
+          <small>A mix of both sides</small>
+        </button>
+      </div>
+    </section>
+
+    <section class="result card hidden" id="result">
+      <p class="eyebrow">Final Result</p>
+      <h1>Your Decision Profile</h1>
+
+      <div class="score-grid">
+        <div class="score-card science-card">
+          <h3>Science Score</h3>
+          <p id="scienceScore">0</p>
+        </div>
+        <div class="score-card art-card">
+          <h3>Art Score</h3>
+          <p id="artScore">0</p>
+        </div>
+      </div>
+
+      <div class="final-box">
+        <h2 id="resultTitle"></h2>
+        <p id="resultText"></p>
+      </div>
+
+      <div class="evidence">
+        <h2>Why This Matters</h2>
+
+        <div class="evidence-grid">
+          <div class="evidence-card">
+            <div class="icon">🧠</div>
+            <h3>The brain matters</h3>
+            <p>
+              The Eagleman video and the neuroscience article show that decisions are connected
+              to the brain, behavior, and actions. That supports the science side.
+            </p>
+          </div>
+
+          <div class="evidence-card">
+            <div class="icon">💡</div>
+            <h3>Priming matters</h3>
+            <p>
+              Priming means something can affect your decision before you even realize it.
+              This shows that decisions can be influenced and studied.
+            </p>
+          </div>
+
+          <div class="evidence-card">
+            <div class="icon">🔢</div>
+            <h3>Too many choices</h3>
+            <p>
+              The Forbes article talks about how the brain can only handle a limited number
+              of choices comfortably. This shows decision making is not just random.
+            </p>
+          </div>
+
+          <div class="evidence-card">
+            <div class="icon">❤️</div>
+            <h3>Feelings still matter</h3>
+            <p>
+              The art article shows that decisions also involve emotions, needs, fears,
+              wants, and personal judgment. That is why decision making is not only science.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-actions">
+        <button class="primary-btn" onclick="restartQuiz()">Try Again</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
